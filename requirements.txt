@@ -1,0 +1,2 @@
+# No runtime dependencies: footprint uses only the Python standard library.
+# A breach check additionally needs your own Have I Been Pwned API key (set FOOTPRINT_HIBP_KEY).

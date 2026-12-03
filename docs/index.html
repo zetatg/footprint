@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>footprint: what's exposed about you online</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>footprint <span class="beta">beta</span></h1>
+  <p class="lead">Check what's exposed about <b>you</b> — an email, phone number or username — and get a step-by-step plan to clean it up. Everything runs in your browser; nothing you type is stored or sent anywhere except the one lookup it's for.</p>
+  <div class="note">This is for checking <b>your own</b> footprint. A browser can't do every check (cross-site username lookups need the <code>footprint</code> command-line tool), and this never invents results — if it can't see something, it says so.</div>
+
+  <form id="form">
+    <input id="q" placeholder="you@email.com · +7 700 123 4567 · your_username" autocomplete="off" spellcheck="false" aria-label="Email, phone or username">
+    <button class="primary" id="go">Check</button>
+  </form>
+  <label class="pw">Optional: also check a password you use <input id="pw" type="password" autocomplete="off" placeholder="checked safely, never sent in full"></label>
+  <p class="kind" id="kind"></p>
+
+  <section id="results"></section>
+
+  <section id="plan" hidden>
+    <h2>Your clean-up plan</h2>
+    <div id="steps"></div>
+  </section>
+
+  <footer>
+    Part of a privacy toolkit:
+    <a href="https://zetatg.github.io/canary/">canary</a> ·
+    <a href="https://zetatg.github.io/haystack/">haystack</a> ·
+    <a href="https://zetatg.github.io/lockdown/">lockdown</a> ·
+    <a href="https://zetatg.github.io/scrub/">scrub</a>.
+    <a href="https://github.com/zetatg/footprint">Source</a>
+  </footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
