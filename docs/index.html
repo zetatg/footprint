@@ -16,6 +16,15 @@
     <input id="q" placeholder="you@email.com · +7 700 123 4567 · your_username" autocomplete="off" spellcheck="false" aria-label="Email, phone or username">
     <button class="primary" id="go">Check</button>
   </form>
+  <div class="opts">
+    <label class="region">Where you live
+      <select id="region">
+        <option value="cis" selected>Kazakhstan / CIS</option>
+        <option value="global">Elsewhere</option>
+        <option value="us">USA</option>
+      </select>
+    </label>
+  </div>
   <label class="pw">Optional: also check a password you use <input id="pw" type="password" autocomplete="off" placeholder="checked safely, never sent in full"></label>
   <p class="kind" id="kind"></p>
 

@@ -1,73 +1,808 @@
 {
-  "_about": "footprint data. URLs for opt-outs and account deletion change over time — verify the current page. Data brokers are mostly US-focused; outside the US, breach response, Google removal and account hygiene matter more.",
-  "sites": [
-    {"name": "GitHub", "cat": "dev", "url": "https://github.com/{}"},
-    {"name": "GitLab", "cat": "dev", "url": "https://gitlab.com/{}"},
-    {"name": "Stack Overflow", "cat": "dev", "url": "https://stackoverflow.com/users/{}"},
-    {"name": "Docker Hub", "cat": "dev", "url": "https://hub.docker.com/u/{}"},
-    {"name": "npm", "cat": "dev", "url": "https://www.npmjs.com/~{}"},
-    {"name": "PyPI", "cat": "dev", "url": "https://pypi.org/user/{}"},
-    {"name": "Replit", "cat": "dev", "url": "https://replit.com/@{}"},
-    {"name": "Instagram", "cat": "social", "url": "https://www.instagram.com/{}"},
-    {"name": "X (Twitter)", "cat": "social", "url": "https://x.com/{}"},
-    {"name": "TikTok", "cat": "social", "url": "https://www.tiktok.com/@{}"},
-    {"name": "Facebook", "cat": "social", "url": "https://www.facebook.com/{}"},
-    {"name": "Reddit", "cat": "social", "url": "https://www.reddit.com/user/{}"},
-    {"name": "Telegram", "cat": "social", "url": "https://t.me/{}"},
-    {"name": "VK", "cat": "social", "url": "https://vk.com/{}"},
-    {"name": "Pinterest", "cat": "social", "url": "https://www.pinterest.com/{}"},
-    {"name": "Snapchat", "cat": "social", "url": "https://www.snapchat.com/add/{}"},
-    {"name": "Threads", "cat": "social", "url": "https://www.threads.net/@{}"},
-    {"name": "YouTube", "cat": "media", "url": "https://www.youtube.com/@{}"},
-    {"name": "Twitch", "cat": "media", "url": "https://www.twitch.tv/{}"},
-    {"name": "SoundCloud", "cat": "media", "url": "https://soundcloud.com/{}"},
-    {"name": "Spotify", "cat": "media", "url": "https://open.spotify.com/user/{}"},
-    {"name": "Vimeo", "cat": "media", "url": "https://vimeo.com/{}"},
-    {"name": "Medium", "cat": "writing", "url": "https://medium.com/@{}"},
-    {"name": "Dev.to", "cat": "writing", "url": "https://dev.to/{}"},
-    {"name": "Substack", "cat": "writing", "url": "https://{}.substack.com"},
-    {"name": "LinkedIn", "cat": "pro", "url": "https://www.linkedin.com/in/{}"},
-    {"name": "Behance", "cat": "pro", "url": "https://www.behance.net/{}"},
-    {"name": "Dribbble", "cat": "pro", "url": "https://dribbble.com/{}"},
-    {"name": "Keybase", "cat": "pro", "url": "https://keybase.io/{}"},
-    {"name": "Steam", "cat": "gaming", "url": "https://steamcommunity.com/id/{}"},
-    {"name": "itch.io", "cat": "gaming", "url": "https://{}.itch.io"},
-    {"name": "Chess.com", "cat": "gaming", "url": "https://www.chess.com/member/{}"},
-    {"name": "Lichess", "cat": "gaming", "url": "https://lichess.org/@/{}"},
-    {"name": "Roblox", "cat": "gaming", "url": "https://www.roblox.com/user.aspx?username={}"},
-    {"name": "Gravatar", "cat": "identity", "url": "https://gravatar.com/{}"},
-    {"name": "About.me", "cat": "identity", "url": "https://about.me/{}"},
-    {"name": "Linktree", "cat": "identity", "url": "https://linktr.ee/{}"},
-    {"name": "Patreon", "cat": "identity", "url": "https://www.patreon.com/{}"}
-  ],
-  "brokers": [
-    {"name": "Google — Results about you", "optout": "https://myactivity.google.com/results-about-you", "note": "Request removal of pages that expose your phone, address or email from Search.", "region": "global"},
-    {"name": "Spokeo", "optout": "https://www.spokeo.com/optout", "note": "Paste the URL of your listing to remove it.", "region": "US"},
-    {"name": "Whitepages", "optout": "https://www.whitepages.com/suppression-requests", "note": "Find your profile, then request suppression.", "region": "US"},
-    {"name": "BeenVerified", "optout": "https://www.beenverified.com/app/optout/search", "note": "Search your name, claim the record, opt out.", "region": "US"},
-    {"name": "Intelius", "optout": "https://www.intelius.com/opt-out/", "note": "Submit a removal request.", "region": "US"},
-    {"name": "PeopleFinders", "optout": "https://www.peoplefinders.com/opt-out", "note": "Locate your record and remove it.", "region": "US"},
-    {"name": "Radaris", "optout": "https://radaris.com/page/how-to-remove", "note": "Claim your profile to control it.", "region": "US"},
-    {"name": "TruePeopleSearch", "optout": "https://www.truepeoplesearch.com/removal", "note": "Enter your record URL to remove.", "region": "US"},
-    {"name": "FastPeopleSearch", "optout": "https://www.fastpeoplesearch.com/removal", "note": "Find and remove your listing.", "region": "US"},
-    {"name": "MyLife", "optout": "https://www.mylife.com/ccpa/index.pubview", "note": "Request deletion of your profile.", "region": "US"},
-    {"name": "Acxiom", "optout": "https://isapps.acxiom.com/optout/optout.aspx", "note": "One of the largest data brokers; opt out of marketing data.", "region": "US"},
-    {"name": "LexisNexis", "optout": "https://optout.lexisnexis.com/", "note": "Suppress data used in background checks.", "region": "US"}
-  ],
-  "deletions": [
-    {"service": "Facebook", "url": "https://www.facebook.com/help/delete_account", "difficulty": "medium"},
-    {"service": "Instagram", "url": "https://www.instagram.com/accounts/remove/request/permanent/", "difficulty": "easy"},
-    {"service": "X (Twitter)", "url": "https://x.com/settings/deactivate", "difficulty": "easy"},
-    {"service": "TikTok", "url": "https://support.tiktok.com/en/account-and-privacy/deleting-an-account", "difficulty": "easy"},
-    {"service": "Snapchat", "url": "https://accounts.snapchat.com/accounts/delete_account", "difficulty": "easy"},
-    {"service": "Reddit", "url": "https://www.reddit.com/settings/account", "difficulty": "easy"},
-    {"service": "LinkedIn", "url": "https://www.linkedin.com/help/linkedin/answer/63", "difficulty": "easy"},
-    {"service": "Google account", "url": "https://myaccount.google.com/deleteaccount", "difficulty": "hard"},
-    {"service": "Discord", "url": "https://support.discord.com/hc/en-us/articles/212500837", "difficulty": "easy"},
-    {"service": "Spotify", "url": "https://support.spotify.com/article/close-account/", "difficulty": "medium"},
-    {"service": "VK", "url": "https://vk.com/blank.php?code=", "difficulty": "medium"},
-    {"service": "Pinterest", "url": "https://www.pinterest.com/settings/", "difficulty": "easy"},
-    {"service": "Steam", "url": "https://help.steampowered.com/en/wizard/HelpDeleteAccount", "difficulty": "hard"},
-    {"service": "Telegram", "url": "https://my.telegram.org/deactivate", "difficulty": "easy"}
+ "_about": "footprint data. Sites marked reliable:false block automated checks (login walls / JS apps), so they're listed for checking by eye instead of being guessed. Opt-out and deletion URLs change over time — verify them. Defaults are Kazakhstan/CIS-first; US data brokers are shown only for the US.",
+ "sites": [
+  {
+   "name": "VK",
+   "cat": "social",
+   "url": "https://vk.com/{}",
+   "region": "cis",
+   "absent": [
+    "Страница удалена либо ещё не создана"
+   ]
+  },
+  {
+   "name": "Odnoklassniki",
+   "cat": "social",
+   "url": "https://ok.ru/{}",
+   "region": "cis"
+  },
+  {
+   "name": "Telegram",
+   "cat": "social",
+   "url": "https://t.me/{}",
+   "region": "cis",
+   "reliable": false
+  },
+  {
+   "name": "My.Mail.ru",
+   "cat": "social",
+   "url": "https://my.mail.ru/mail/{}/",
+   "region": "cis"
+  },
+  {
+   "name": "Habr",
+   "cat": "dev",
+   "url": "https://habr.com/ru/users/{}/",
+   "region": "cis"
+  },
+  {
+   "name": "Habr Career",
+   "cat": "pro",
+   "url": "https://career.habr.com/{}",
+   "region": "cis"
+  },
+  {
+   "name": "Pikabu",
+   "cat": "social",
+   "url": "https://pikabu.ru/@{}",
+   "region": "cis"
+  },
+  {
+   "name": "LiveJournal",
+   "cat": "writing",
+   "url": "https://{}.livejournal.com",
+   "region": "cis"
+  },
+  {
+   "name": "Dzen",
+   "cat": "writing",
+   "url": "https://dzen.ru/{}",
+   "region": "cis",
+   "reliable": false
+  },
+  {
+   "name": "Drive2",
+   "cat": "social",
+   "url": "https://www.drive2.ru/users/{}/",
+   "region": "cis"
+  },
+  {
+   "name": "Kwork",
+   "cat": "pro",
+   "url": "https://kwork.ru/user/{}",
+   "region": "cis"
+  },
+  {
+   "name": "FL.ru",
+   "cat": "pro",
+   "url": "https://www.fl.ru/users/{}/",
+   "region": "cis"
+  },
+  {
+   "name": "Coub",
+   "cat": "media",
+   "url": "https://coub.com/{}",
+   "region": "cis"
+  },
+  {
+   "name": "GitHub",
+   "cat": "dev",
+   "url": "https://github.com/{}"
+  },
+  {
+   "name": "GitLab",
+   "cat": "dev",
+   "url": "https://gitlab.com/{}"
+  },
+  {
+   "name": "Bitbucket",
+   "cat": "dev",
+   "url": "https://bitbucket.org/{}/"
+  },
+  {
+   "name": "Codeforces",
+   "cat": "dev",
+   "url": "https://codeforces.com/profile/{}"
+  },
+  {
+   "name": "LeetCode",
+   "cat": "dev",
+   "url": "https://leetcode.com/u/{}/",
+   "reliable": false
+  },
+  {
+   "name": "HackerRank",
+   "cat": "dev",
+   "url": "https://www.hackerrank.com/profile/{}",
+   "reliable": false
+  },
+  {
+   "name": "Kaggle",
+   "cat": "dev",
+   "url": "https://www.kaggle.com/{}",
+   "reliable": false
+  },
+  {
+   "name": "Hugging Face",
+   "cat": "dev",
+   "url": "https://huggingface.co/{}"
+  },
+  {
+   "name": "CodePen",
+   "cat": "dev",
+   "url": "https://codepen.io/{}"
+  },
+  {
+   "name": "Replit",
+   "cat": "dev",
+   "url": "https://replit.com/@{}"
+  },
+  {
+   "name": "npm",
+   "cat": "dev",
+   "url": "https://www.npmjs.com/~{}"
+  },
+  {
+   "name": "PyPI",
+   "cat": "dev",
+   "url": "https://pypi.org/user/{}/"
+  },
+  {
+   "name": "Docker Hub",
+   "cat": "dev",
+   "url": "https://hub.docker.com/u/{}",
+   "reliable": false
+  },
+  {
+   "name": "Hacker News",
+   "cat": "dev",
+   "url": "https://news.ycombinator.com/user?id={}",
+   "absent": [
+    "No such user."
+   ]
+  },
+  {
+   "name": "Lobsters",
+   "cat": "dev",
+   "url": "https://lobste.rs/u/{}"
+  },
+  {
+   "name": "Scratch",
+   "cat": "dev",
+   "url": "https://scratch.mit.edu/users/{}/"
+  },
+  {
+   "name": "Pastebin",
+   "cat": "dev",
+   "url": "https://pastebin.com/u/{}"
+  },
+  {
+   "name": "HackerOne",
+   "cat": "security",
+   "url": "https://hackerone.com/{}",
+   "reliable": false
+  },
+  {
+   "name": "TryHackMe",
+   "cat": "security",
+   "url": "https://tryhackme.com/p/{}",
+   "reliable": false
+  },
+  {
+   "name": "Keybase",
+   "cat": "security",
+   "url": "https://keybase.io/{}"
+  },
+  {
+   "name": "Instagram",
+   "cat": "social",
+   "url": "https://www.instagram.com/{}/",
+   "reliable": false
+  },
+  {
+   "name": "X (Twitter)",
+   "cat": "social",
+   "url": "https://x.com/{}",
+   "reliable": false
+  },
+  {
+   "name": "TikTok",
+   "cat": "social",
+   "url": "https://www.tiktok.com/@{}",
+   "reliable": false
+  },
+  {
+   "name": "Facebook",
+   "cat": "social",
+   "url": "https://www.facebook.com/{}",
+   "reliable": false
+  },
+  {
+   "name": "Threads",
+   "cat": "social",
+   "url": "https://www.threads.net/@{}",
+   "reliable": false
+  },
+  {
+   "name": "Snapchat",
+   "cat": "social",
+   "url": "https://www.snapchat.com/add/{}",
+   "reliable": false
+  },
+  {
+   "name": "Pinterest",
+   "cat": "social",
+   "url": "https://www.pinterest.com/{}/",
+   "reliable": false
+  },
+  {
+   "name": "Reddit",
+   "cat": "social",
+   "url": "https://www.reddit.com/user/{}",
+   "absent": [
+    "Sorry, nobody on Reddit goes by that name"
+   ]
+  },
+  {
+   "name": "Mastodon (social)",
+   "cat": "social",
+   "url": "https://mastodon.social/@{}"
+  },
+  {
+   "name": "Bluesky",
+   "cat": "social",
+   "url": "https://bsky.app/profile/{}.bsky.social",
+   "reliable": false
+  },
+  {
+   "name": "Tumblr",
+   "cat": "social",
+   "url": "https://{}.tumblr.com"
+  },
+  {
+   "name": "Quora",
+   "cat": "social",
+   "url": "https://www.quora.com/profile/{}",
+   "reliable": false
+  },
+  {
+   "name": "Disqus",
+   "cat": "social",
+   "url": "https://disqus.com/by/{}/",
+   "reliable": false
+  },
+  {
+   "name": "YouTube",
+   "cat": "media",
+   "url": "https://www.youtube.com/@{}"
+  },
+  {
+   "name": "Twitch",
+   "cat": "media",
+   "url": "https://www.twitch.tv/{}",
+   "reliable": false
+  },
+  {
+   "name": "Kick",
+   "cat": "media",
+   "url": "https://kick.com/{}",
+   "reliable": false
+  },
+  {
+   "name": "SoundCloud",
+   "cat": "media",
+   "url": "https://soundcloud.com/{}"
+  },
+  {
+   "name": "Spotify",
+   "cat": "media",
+   "url": "https://open.spotify.com/user/{}",
+   "reliable": false
+  },
+  {
+   "name": "Last.fm",
+   "cat": "media",
+   "url": "https://www.last.fm/user/{}"
+  },
+  {
+   "name": "Mixcloud",
+   "cat": "media",
+   "url": "https://www.mixcloud.com/{}/",
+   "reliable": false
+  },
+  {
+   "name": "Bandcamp",
+   "cat": "media",
+   "url": "https://{}.bandcamp.com"
+  },
+  {
+   "name": "Vimeo",
+   "cat": "media",
+   "url": "https://vimeo.com/{}"
+  },
+  {
+   "name": "Dailymotion",
+   "cat": "media",
+   "url": "https://www.dailymotion.com/{}"
+  },
+  {
+   "name": "Imgur",
+   "cat": "media",
+   "url": "https://imgur.com/user/{}",
+   "reliable": false
+  },
+  {
+   "name": "Flickr",
+   "cat": "media",
+   "url": "https://www.flickr.com/people/{}/"
+  },
+  {
+   "name": "Unsplash",
+   "cat": "media",
+   "url": "https://unsplash.com/@{}"
+  },
+  {
+   "name": "Letterboxd",
+   "cat": "media",
+   "url": "https://letterboxd.com/{}/"
+  },
+  {
+   "name": "Medium",
+   "cat": "writing",
+   "url": "https://medium.com/@{}"
+  },
+  {
+   "name": "Dev.to",
+   "cat": "writing",
+   "url": "https://dev.to/{}"
+  },
+  {
+   "name": "Hashnode",
+   "cat": "writing",
+   "url": "https://hashnode.com/@{}"
+  },
+  {
+   "name": "Substack",
+   "cat": "writing",
+   "url": "https://{}.substack.com"
+  },
+  {
+   "name": "WordPress",
+   "cat": "writing",
+   "url": "https://{}.wordpress.com"
+  },
+  {
+   "name": "Blogger",
+   "cat": "writing",
+   "url": "https://{}.blogspot.com"
+  },
+  {
+   "name": "Wattpad",
+   "cat": "writing",
+   "url": "https://www.wattpad.com/user/{}"
+  },
+  {
+   "name": "Wikipedia",
+   "cat": "writing",
+   "url": "https://en.wikipedia.org/wiki/User:{}"
+  },
+  {
+   "name": "LinkedIn",
+   "cat": "pro",
+   "url": "https://www.linkedin.com/in/{}",
+   "reliable": false
+  },
+  {
+   "name": "Behance",
+   "cat": "pro",
+   "url": "https://www.behance.net/{}"
+  },
+  {
+   "name": "Dribbble",
+   "cat": "pro",
+   "url": "https://dribbble.com/{}"
+  },
+  {
+   "name": "DeviantArt",
+   "cat": "pro",
+   "url": "https://www.deviantart.com/{}"
+  },
+  {
+   "name": "ArtStation",
+   "cat": "pro",
+   "url": "https://www.artstation.com/{}",
+   "reliable": false
+  },
+  {
+   "name": "Fiverr",
+   "cat": "pro",
+   "url": "https://www.fiverr.com/{}",
+   "reliable": false
+  },
+  {
+   "name": "Freelancer",
+   "cat": "pro",
+   "url": "https://www.freelancer.com/u/{}"
+  },
+  {
+   "name": "Product Hunt",
+   "cat": "pro",
+   "url": "https://www.producthunt.com/@{}",
+   "reliable": false
+  },
+  {
+   "name": "Calendly",
+   "cat": "pro",
+   "url": "https://calendly.com/{}"
+  },
+  {
+   "name": "Instructables",
+   "cat": "pro",
+   "url": "https://www.instructables.com/member/{}/"
+  },
+  {
+   "name": "Thingiverse",
+   "cat": "pro",
+   "url": "https://www.thingiverse.com/{}/designs",
+   "reliable": false
+  },
+  {
+   "name": "Trello",
+   "cat": "pro",
+   "url": "https://trello.com/{}"
+  },
+  {
+   "name": "Steam",
+   "cat": "gaming",
+   "url": "https://steamcommunity.com/id/{}",
+   "absent": [
+    "The specified profile could not be found"
+   ]
+  },
+  {
+   "name": "itch.io",
+   "cat": "gaming",
+   "url": "https://{}.itch.io"
+  },
+  {
+   "name": "Chess.com",
+   "cat": "gaming",
+   "url": "https://www.chess.com/member/{}"
+  },
+  {
+   "name": "Lichess",
+   "cat": "gaming",
+   "url": "https://lichess.org/@/{}"
+  },
+  {
+   "name": "osu!",
+   "cat": "gaming",
+   "url": "https://osu.ppy.sh/users/{}"
+  },
+  {
+   "name": "FACEIT",
+   "cat": "gaming",
+   "url": "https://www.faceit.com/en/players/{}",
+   "reliable": false
+  },
+  {
+   "name": "Speedrun.com",
+   "cat": "gaming",
+   "url": "https://www.speedrun.com/users/{}"
+  },
+  {
+   "name": "NameMC (Minecraft)",
+   "cat": "gaming",
+   "url": "https://namemc.com/profile/{}",
+   "reliable": false
+  },
+  {
+   "name": "Duolingo",
+   "cat": "gaming",
+   "url": "https://www.duolingo.com/profile/{}",
+   "reliable": false
+  },
+  {
+   "name": "Gravatar",
+   "cat": "identity",
+   "url": "https://gravatar.com/{}"
+  },
+  {
+   "name": "About.me",
+   "cat": "identity",
+   "url": "https://about.me/{}"
+  },
+  {
+   "name": "Linktree",
+   "cat": "identity",
+   "url": "https://linktr.ee/{}"
+  },
+  {
+   "name": "Patreon",
+   "cat": "identity",
+   "url": "https://www.patreon.com/{}"
+  },
+  {
+   "name": "Ko-fi",
+   "cat": "identity",
+   "url": "https://ko-fi.com/{}"
+  },
+  {
+   "name": "Buy Me a Coffee",
+   "cat": "identity",
+   "url": "https://www.buymeacoffee.com/{}"
+  },
+  {
+   "name": "Gumroad",
+   "cat": "identity",
+   "url": "https://{}.gumroad.com"
+  },
+  {
+   "name": "Etsy",
+   "cat": "identity",
+   "url": "https://www.etsy.com/shop/{}"
+  },
+  {
+   "name": "eBay",
+   "cat": "identity",
+   "url": "https://www.ebay.com/usr/{}",
+   "reliable": false
+  }
+ ],
+ "brokers": [
+  {
+   "name": "Google — Results about you",
+   "optout": "https://myactivity.google.com/results-about-you",
+   "note": "Request removal of pages that expose your phone, address or email from Search.",
+   "region": "global"
+  },
+  {
+   "name": "Spokeo",
+   "optout": "https://www.spokeo.com/optout",
+   "note": "Paste the URL of your listing to remove it.",
+   "region": "us"
+  },
+  {
+   "name": "Whitepages",
+   "optout": "https://www.whitepages.com/suppression-requests",
+   "note": "Find your profile, then request suppression.",
+   "region": "us"
+  },
+  {
+   "name": "BeenVerified",
+   "optout": "https://www.beenverified.com/app/optout/search",
+   "note": "Search your name, claim the record, opt out.",
+   "region": "us"
+  },
+  {
+   "name": "Intelius",
+   "optout": "https://www.intelius.com/opt-out/",
+   "note": "Submit a removal request.",
+   "region": "us"
+  },
+  {
+   "name": "PeopleFinders",
+   "optout": "https://www.peoplefinders.com/opt-out",
+   "note": "Locate your record and remove it.",
+   "region": "us"
+  },
+  {
+   "name": "Radaris",
+   "optout": "https://radaris.com/page/how-to-remove",
+   "note": "Claim your profile to control it.",
+   "region": "us"
+  },
+  {
+   "name": "TruePeopleSearch",
+   "optout": "https://www.truepeoplesearch.com/removal",
+   "note": "Enter your record URL to remove.",
+   "region": "us"
+  },
+  {
+   "name": "FastPeopleSearch",
+   "optout": "https://www.fastpeoplesearch.com/removal",
+   "note": "Find and remove your listing.",
+   "region": "us"
+  },
+  {
+   "name": "MyLife",
+   "optout": "https://www.mylife.com/ccpa/index.pubview",
+   "note": "Request deletion of your profile.",
+   "region": "us"
+  },
+  {
+   "name": "Acxiom",
+   "optout": "https://isapps.acxiom.com/optout/optout.aspx",
+   "note": "One of the largest data brokers; opt out of marketing data.",
+   "region": "us"
+  },
+  {
+   "name": "LexisNexis",
+   "optout": "https://optout.lexisnexis.com/",
+   "note": "Suppress data used in background checks.",
+   "region": "us"
+  }
+ ],
+ "deletions": [
+  {
+   "service": "Facebook",
+   "url": "https://www.facebook.com/help/delete_account",
+   "difficulty": "medium"
+  },
+  {
+   "service": "Instagram",
+   "url": "https://www.instagram.com/accounts/remove/request/permanent/",
+   "difficulty": "easy"
+  },
+  {
+   "service": "X (Twitter)",
+   "url": "https://x.com/settings/deactivate",
+   "difficulty": "easy"
+  },
+  {
+   "service": "TikTok",
+   "url": "https://support.tiktok.com/en/account-and-privacy/deleting-an-account",
+   "difficulty": "easy"
+  },
+  {
+   "service": "Snapchat",
+   "url": "https://accounts.snapchat.com/accounts/delete_account",
+   "difficulty": "easy"
+  },
+  {
+   "service": "Reddit",
+   "url": "https://www.reddit.com/settings/account",
+   "difficulty": "easy"
+  },
+  {
+   "service": "LinkedIn",
+   "url": "https://www.linkedin.com/help/linkedin/answer/63",
+   "difficulty": "easy"
+  },
+  {
+   "service": "Google account",
+   "url": "https://myaccount.google.com/deleteaccount",
+   "difficulty": "hard"
+  },
+  {
+   "service": "Discord",
+   "url": "https://support.discord.com/hc/en-us/articles/212500837",
+   "difficulty": "easy"
+  },
+  {
+   "service": "Spotify",
+   "url": "https://support.spotify.com/article/close-account/",
+   "difficulty": "medium"
+  },
+  {
+   "service": "Pinterest",
+   "url": "https://www.pinterest.com/settings/",
+   "difficulty": "easy"
+  },
+  {
+   "service": "Steam",
+   "url": "https://help.steampowered.com/en/wizard/HelpDeleteAccount",
+   "difficulty": "hard"
+  },
+  {
+   "service": "Telegram",
+   "url": "https://my.telegram.org/deactivate",
+   "difficulty": "easy"
+  },
+  {
+   "service": "VK",
+   "url": "https://vk.com/settings",
+   "difficulty": "medium",
+   "region": "cis"
+  },
+  {
+   "service": "Odnoklassniki",
+   "url": "https://ok.ru/settings",
+   "difficulty": "medium",
+   "region": "cis"
+  },
+  {
+   "service": "Mail.ru (VK ID)",
+   "url": "https://id.mail.ru/",
+   "difficulty": "medium",
+   "region": "cis"
+  },
+  {
+   "service": "Yandex ID",
+   "url": "https://id.yandex.ru/",
+   "difficulty": "medium",
+   "region": "cis"
+  }
+ ],
+ "regional": {
+  "cis": [
+   {
+    "priority": "now",
+    "kind": "phone",
+    "title": "Hide your number in caller-ID apps",
+    "detail": "In Kazakhstan and the CIS, caller-ID apps are the biggest phone leak: anyone can look up a number and see the names other people saved it under (\"tags\"). Remove your tags and hide your profile in GetContact, unlist yourself from Truecaller, and in Telegram set Privacy → Phone number to Nobody and 'Who can find me by my number' to My contacts.",
+    "links": [
+     [
+      "GetContact — manage / remove tags",
+      "https://www.getcontact.com/en/manage"
+     ],
+     [
+      "Truecaller — unlist",
+      "https://www.truecaller.com/unlisting"
+     ],
+     [
+      "Telegram privacy FAQ",
+      "https://telegram.org/faq"
+     ]
+    ]
+   },
+   {
+    "priority": "now",
+    "kind": "any",
+    "title": "Secure eGov and banking apps",
+    "detail": "Your IIN, address and phone sit behind eGov and banking apps like Kaspi, so these are what attackers go after. Turn on biometrics/2FA, review the list of signed-in devices, and never read an SMS code to anyone — banks and eGov never ask for it on a call. Review which services have your consent to use your personal data.",
+    "links": [
+     [
+      "eGov.kz",
+      "https://egov.kz/"
+     ],
+     [
+      "Kaspi.kz",
+      "https://kaspi.kz/"
+     ]
+    ]
+   },
+   {
+    "priority": "soon",
+    "kind": "phone",
+    "title": "Delete old classified ads",
+    "detail": "Listings on OLX, Kolesa and Krisha publish your phone number and often your district, and stay cached long after the sale. Delete or archive old ads, and use a secondary number for new ones.",
+    "links": [
+     [
+      "OLX.kz",
+      "https://www.olx.kz/"
+     ],
+     [
+      "Kolesa.kz",
+      "https://kolesa.kz/"
+     ],
+     [
+      "Krisha.kz",
+      "https://krisha.kz/"
+     ]
+    ]
+   },
+   {
+    "priority": "soon",
+    "kind": "any",
+    "title": "Lock down Russian-language accounts",
+    "detail": "VK and Odnoklassniki profiles are often public by default and indexed by search engines. Close your profile, hide your friends list, phone and birth date, and delete accounts you no longer use (including old Mail.ru and Yandex mailboxes).",
+    "links": [
+     [
+      "VK privacy settings",
+      "https://vk.com/settings?act=privacy"
+     ],
+     [
+      "Odnoklassniki settings",
+      "https://ok.ru/settings"
+     ],
+     [
+      "Mail.ru (VK ID)",
+      "https://id.mail.ru/"
+     ],
+     [
+      "Yandex ID",
+      "https://id.yandex.ru/"
+     ]
+    ]
+   },
+   {
+    "priority": "ongoing",
+    "kind": "any",
+    "title": "Use your right to have data deleted",
+    "detail": "Kazakhstan's Law on Personal Data and Their Protection lets you ask a company to stop processing and delete your data. If a shop, service or site holds your details, send them a written deletion request (email support is usually enough) and keep the reply.",
+    "links": []
+   }
   ]
+ }
 }

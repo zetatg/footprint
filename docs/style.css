@@ -39,3 +39,9 @@ h2 { font-size: 1.2rem; margin: 24px 0 4px; }
 .step .d { color: var(--muted); font-size: .9rem; }
 footer { margin-top: 26px; color: var(--muted); font-size: .82rem; text-align: center; line-height: 2; }
 a { color: var(--accent); } code { font-family: ui-monospace, Menlo, Consolas, monospace; }
+.opts { margin-top: 10px; }
+.region { color: var(--muted); font-size: .85rem; }
+.region select { margin-left: 8px; padding: 6px 10px; background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: 8px; font: inherit; }
+.profiles a.local { border-color: #f5c51855; }
+.profiles a .eye { color: var(--accent); }
+.profiles-h { margin: 12px 0 0; color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; }

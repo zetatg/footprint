@@ -1,1 +1,390 @@
-{"kinds": [{"v": "me@example.com", "kind": "email"}, {"v": "+77028931377", "kind": "phone"}, {"v": "+442079460958", "kind": "phone"}, {"v": "+998901234567", "kind": "phone"}, {"v": "zetatg", "kind": "username"}, {"v": "cool_dev-99", "kind": "username"}, {"v": "!!bad!!", "kind": "unknown"}, {"v": "07700900123", "kind": "phone"}], "phones": [{"v": "+77028931377", "normalised": "+77028931377", "country": "Russia / Kazakhstan", "digits": 11, "plausible": true}, {"v": "+442079460958", "normalised": "+442079460958", "country": "United Kingdom", "digits": 12, "plausible": true}, {"v": "+998901234567", "normalised": "+998901234567", "country": "Uzbekistan", "digits": 12, "plausible": true}, {"v": "77028931377", "normalised": "77028931377", "country": null, "digits": 11, "plausible": true}], "plans": {"email_breached": [["now", "Your email is in 2 known breach(es)"], ["soon", "This email has a public Gravatar"], ["now", "Remove yourself from Google results & data brokers"], ["ongoing", "Lock down what's left"]], "username": [["soon", "Audit accounts under this username"], ["now", "Remove yourself from Google results & data brokers"], ["ongoing", "Lock down what's left"]], "phone": [["soon", "Phone number (Russia / Kazakhstan)"], ["now", "Remove yourself from Google results & data brokers"], ["ongoing", "Lock down what's left"]], "general": [["now", "Remove yourself from Google results & data brokers"], ["ongoing", "Lock down what's left"]]}}
+{
+ "kinds": [
+  {
+   "v": "me@example.com",
+   "kind": "email"
+  },
+  {
+   "v": "first.last+tag@sub.domain.co",
+   "kind": "email"
+  },
+  {
+   "v": "+7 702 893 1377",
+   "kind": "phone"
+  },
+  {
+   "v": "+442079460958",
+   "kind": "phone"
+  },
+  {
+   "v": "07700900123",
+   "kind": "phone"
+  },
+  {
+   "v": "zetatg",
+   "kind": "username"
+  },
+  {
+   "v": "cool_dev-99",
+   "kind": "username"
+  },
+  {
+   "v": "not a thing!!",
+   "kind": "unknown"
+  },
+  {
+   "v": "a",
+   "kind": "unknown"
+  }
+ ],
+ "phones": [
+  {
+   "v": "+77028931377",
+   "normalised": "+77028931377",
+   "country": "Kazakhstan",
+   "digits": 11,
+   "plausible": true,
+   "region": "cis"
+  },
+  {
+   "v": "+77272501234",
+   "normalised": "+77272501234",
+   "country": "Kazakhstan",
+   "digits": 11,
+   "plausible": true,
+   "region": "cis"
+  },
+  {
+   "v": "+79161234567",
+   "normalised": "+79161234567",
+   "country": "Russia",
+   "digits": 11,
+   "plausible": true,
+   "region": "cis"
+  },
+  {
+   "v": "+996555123456",
+   "normalised": "+996555123456",
+   "country": "Kyrgyzstan",
+   "digits": 12,
+   "plausible": true,
+   "region": "cis"
+  },
+  {
+   "v": "+998901234567",
+   "normalised": "+998901234567",
+   "country": "Uzbekistan",
+   "digits": 12,
+   "plausible": true,
+   "region": "cis"
+  },
+  {
+   "v": "+442079460958",
+   "normalised": "+442079460958",
+   "country": "United Kingdom",
+   "digits": 12,
+   "plausible": true,
+   "region": "global"
+  },
+  {
+   "v": "+14155550123",
+   "normalised": "+14155550123",
+   "country": "USA / Canada",
+   "digits": 11,
+   "plausible": true,
+   "region": "us"
+  },
+  {
+   "v": "77028931377",
+   "normalised": "77028931377",
+   "country": null,
+   "digits": 11,
+   "plausible": true,
+   "region": "cis"
+  },
+  {
+   "v": "+12",
+   "normalised": "+12",
+   "country": "USA / Canada",
+   "digits": 2,
+   "plausible": false,
+   "region": "us"
+  },
+  {
+   "v": "+37444123456",
+   "normalised": "+37444123456",
+   "country": "Armenia",
+   "digits": 11,
+   "plausible": true,
+   "region": "cis"
+  }
+ ],
+ "plans": {
+  "cis": {
+   "email_breached": [
+    [
+     "now",
+     "Your email is in 2 known breach(es)"
+    ],
+    [
+     "now",
+     "Secure eGov and banking apps"
+    ],
+    [
+     "now",
+     "Remove your details from Google results"
+    ],
+    [
+     "soon",
+     "This email has a public Gravatar"
+    ],
+    [
+     "soon",
+     "Lock down Russian-language accounts"
+    ],
+    [
+     "ongoing",
+     "Use your right to have data deleted"
+    ],
+    [
+     "ongoing",
+     "If you've lived in the US: opt out of data brokers"
+    ],
+    [
+     "ongoing",
+     "Lock down what's left"
+    ]
+   ],
+   "username": [
+    [
+     "now",
+     "Secure eGov and banking apps"
+    ],
+    [
+     "now",
+     "Remove your details from Google results"
+    ],
+    [
+     "soon",
+     "Audit accounts under this username"
+    ],
+    [
+     "soon",
+     "Lock down Russian-language accounts"
+    ],
+    [
+     "ongoing",
+     "Use your right to have data deleted"
+    ],
+    [
+     "ongoing",
+     "If you've lived in the US: opt out of data brokers"
+    ],
+    [
+     "ongoing",
+     "Lock down what's left"
+    ]
+   ],
+   "phone": [
+    [
+     "now",
+     "Hide your number in caller-ID apps"
+    ],
+    [
+     "now",
+     "Secure eGov and banking apps"
+    ],
+    [
+     "now",
+     "Remove your details from Google results"
+    ],
+    [
+     "soon",
+     "Delete old classified ads"
+    ],
+    [
+     "soon",
+     "Lock down Russian-language accounts"
+    ],
+    [
+     "ongoing",
+     "Use your right to have data deleted"
+    ],
+    [
+     "ongoing",
+     "If you've lived in the US: opt out of data brokers"
+    ],
+    [
+     "ongoing",
+     "Lock down what's left"
+    ]
+   ],
+   "general": [
+    [
+     "now",
+     "Hide your number in caller-ID apps"
+    ],
+    [
+     "now",
+     "Secure eGov and banking apps"
+    ],
+    [
+     "now",
+     "Remove your details from Google results"
+    ],
+    [
+     "soon",
+     "Delete old classified ads"
+    ],
+    [
+     "soon",
+     "Lock down Russian-language accounts"
+    ],
+    [
+     "ongoing",
+     "Use your right to have data deleted"
+    ],
+    [
+     "ongoing",
+     "If you've lived in the US: opt out of data brokers"
+    ],
+    [
+     "ongoing",
+     "Lock down what's left"
+    ]
+   ]
+  },
+  "global": {
+   "email_breached": [
+    [
+     "now",
+     "Your email is in 2 known breach(es)"
+    ],
+    [
+     "now",
+     "Remove your details from Google results"
+    ],
+    [
+     "soon",
+     "This email has a public Gravatar"
+    ],
+    [
+     "ongoing",
+     "If you've lived in the US: opt out of data brokers"
+    ],
+    [
+     "ongoing",
+     "Lock down what's left"
+    ]
+   ],
+   "username": [
+    [
+     "now",
+     "Remove your details from Google results"
+    ],
+    [
+     "soon",
+     "Audit accounts under this username"
+    ],
+    [
+     "ongoing",
+     "If you've lived in the US: opt out of data brokers"
+    ],
+    [
+     "ongoing",
+     "Lock down what's left"
+    ]
+   ],
+   "phone": [
+    [
+     "now",
+     "Remove your details from Google results"
+    ],
+    [
+     "soon",
+     "Phone number (Kazakhstan)"
+    ],
+    [
+     "ongoing",
+     "If you've lived in the US: opt out of data brokers"
+    ],
+    [
+     "ongoing",
+     "Lock down what's left"
+    ]
+   ],
+   "general": [
+    [
+     "now",
+     "Remove your details from Google results"
+    ],
+    [
+     "ongoing",
+     "If you've lived in the US: opt out of data brokers"
+    ],
+    [
+     "ongoing",
+     "Lock down what's left"
+    ]
+   ]
+  },
+  "us": {
+   "email_breached": [
+    [
+     "now",
+     "Your email is in 2 known breach(es)"
+    ],
+    [
+     "now",
+     "Remove yourself from Google results & data brokers"
+    ],
+    [
+     "soon",
+     "This email has a public Gravatar"
+    ],
+    [
+     "ongoing",
+     "Lock down what's left"
+    ]
+   ],
+   "username": [
+    [
+     "now",
+     "Remove yourself from Google results & data brokers"
+    ],
+    [
+     "soon",
+     "Audit accounts under this username"
+    ],
+    [
+     "ongoing",
+     "Lock down what's left"
+    ]
+   ],
+   "phone": [
+    [
+     "now",
+     "Remove yourself from Google results & data brokers"
+    ],
+    [
+     "soon",
+     "Phone number (Kazakhstan)"
+    ],
+    [
+     "ongoing",
+     "Lock down what's left"
+    ]
+   ],
+   "general": [
+    [
+     "now",
+     "Remove yourself from Google results & data brokers"
+    ],
+    [
+     "ongoing",
+     "Lock down what's left"
+    ]
+   ]
+  }
+ }
+}

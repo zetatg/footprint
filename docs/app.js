@@ -1,5 +1,5 @@
 import {
-  kindOf, normEmail, normPhone, normUser, phoneInspect, gravatarHash,
+  kindOf, normEmail, normPhone, normUser, phoneInspect, regionOf,
   buildPlan, checkGravatar, checkPwnedPassword, profileLinks,
 } from "./footprint.js";
 
@@ -61,7 +61,8 @@ async function run() {
     : `Detected: ${kind}`;
   $("go").disabled = true;
 
-  let planOpts = {};
+  const region = $("region").value;
+  let planOpts = { region };
   try {
     if (kind === "email") {
       const email = normEmail(value);
@@ -78,6 +79,7 @@ async function run() {
     } else if (kind === "phone") {
       const info = phoneInspect(normPhone(value));
       planOpts.phoneCountry = info.country;
+      if (info.country) planOpts.region = regionOf(info.country);
       const c = card("Phone · " + info.normalised);
       results.append(c);
       c.append(row(info.country ? "info" : "warn",
@@ -88,15 +90,25 @@ async function run() {
       const user = normUser(value);
       const c = card("Username · " + user);
       results.append(c);
-      c.append(row("info", `A browser can't auto-check these (sites block cross-origin reads). Open each to see if it's you, or run <code>footprint username ${user}</code> to check all ${DATA.sites.length} automatically.`));
-      const grid = el("div", "profiles");
-      for (const p of profileLinks(DATA, user)) {
-        const a = el("a");
-        a.href = p.url; a.target = "_blank"; a.rel = "noopener noreferrer";
-        a.innerHTML = `${p.name}<span>${p.cat}</span>`;
-        grid.append(a);
+      c.append(row("info", `A browser can't auto-check these (sites block cross-origin reads). Open each to see if it's you, or run <code>footprint username ${user}</code> to check all ${DATA.sites.length} automatically. Sites marked <b>check by eye</b> block automated checks even from the CLI.`));
+      const links = profileLinks(DATA, user, region);
+      const groups = [["Local sites", links.filter((p) => p.region === region)],
+                      ["Everywhere else", links.filter((p) => p.region !== region)]];
+      for (const [label, list] of groups) {
+        if (!list.length) continue;
+        if (groups[0][1].length) c.append(el("p", "profiles-h", label));
+        const grid = el("div", "profiles");
+        for (const p of list) {
+          const a = el("a", p.region === region ? "local" : null);
+          a.href = p.url; a.target = "_blank"; a.rel = "noopener noreferrer";
+          a.textContent = p.name;
+          const tag = el("span", p.manual ? "eye" : null);
+          tag.textContent = p.manual ? "check by eye" : p.cat;
+          a.append(tag);
+          grid.append(a);
+        }
+        c.append(grid);
       }
-      c.append(grid);
     }
 
     // optional password exposure check (k-anonymity, safe)

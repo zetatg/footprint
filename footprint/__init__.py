@@ -4,4 +4,4 @@ This is a self-assessment tool. Use it to check your OWN email, phone or usernam
 to shrink your own digital footprint. It is not built for profiling other people, and it
 never invents results — if a check can't be done, it says so.
 """
-__version__ = "1.0.0-beta"
+__version__ = "1.1.0-beta"

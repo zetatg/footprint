@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { kindOf, phoneInspect, buildPlan, gravatarHash } from "../docs/footprint.js";
+import { kindOf, phoneInspect, regionOf, buildPlan, gravatarHash, profileLinks } from "../docs/footprint.js";
 
 const ROOT = new URL("..", import.meta.url).pathname;
 const DATA = JSON.parse(readFileSync(ROOT + "docs/data.json", "utf8"));
@@ -23,15 +23,28 @@ test("phone metadata matches Python", () => {
     assert.equal(r.digits, p.digits, p.v);
     assert.equal(r.plausible, p.plausible, p.v);
     assert.equal(r.normalised, p.normalised, p.v);
+    assert.equal(regionOf(r.country), p.region, p.v);
   }
 });
 
-test("clean-up plan structure matches Python", () => {
+test("clean-up plan structure matches Python in every region", () => {
   const sig = (steps) => steps.map((s) => [s.priority, s.title]);
-  assert.deepEqual(sig(buildPlan(DATA, "email", { breaches: ["Adobe", "LinkedIn"], gravatar: true })), PAR.plans.email_breached);
-  assert.deepEqual(sig(buildPlan(DATA, "username")), PAR.plans.username);
-  assert.deepEqual(sig(buildPlan(DATA, "phone", { phoneCountry: "Russia / Kazakhstan" })), PAR.plans.phone);
-  assert.deepEqual(sig(buildPlan(DATA, "general")), PAR.plans.general);
+  for (const region of ["cis", "global", "us"]) {
+    const P = PAR.plans[region];
+    assert.deepEqual(sig(buildPlan(DATA, "email", { region, breaches: ["Adobe", "LinkedIn"], gravatar: true })), P.email_breached, region);
+    assert.deepEqual(sig(buildPlan(DATA, "username", { region })), P.username, region);
+    assert.deepEqual(sig(buildPlan(DATA, "phone", { region, phoneCountry: "Kazakhstan" })), P.phone, region);
+    assert.deepEqual(sig(buildPlan(DATA, "general", { region })), P.general, region);
+  }
+});
+
+test("profile links put local sites first and flag manual ones", () => {
+  const links = profileLinks(DATA, "zetatg", "cis");
+  const firstOther = links.findIndex((l) => l.region !== "cis");
+  assert.ok(firstOther > 0);
+  assert.ok(links.slice(firstOther).every((l) => l.region !== "cis"));
+  assert.ok(links.find((l) => l.name === "Telegram").manual);
+  assert.equal(links.length, DATA.sites.length);
 });
 
 test("gravatar hash matches a known md5 vector", () => {
@@ -40,7 +53,7 @@ test("gravatar hash matches a known md5 vector", () => {
 
 test("every plan link is https", () => {
   for (const k of ["email", "phone", "username", "general"]) {
-    for (const s of buildPlan(DATA, k, { breaches: ["X"], gravatar: true, phoneCountry: "Kazakhstan" })) {
+    for (const region of ["cis", "global", "us"]) for (const s of buildPlan(DATA, k, { region, breaches: ["X"], gravatar: true, phoneCountry: "Kazakhstan" })) {
       for (const [, url] of s.links) assert.ok(url.startsWith("https://"), url);
     }
   }
